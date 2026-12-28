@@ -1,0 +1,5 @@
+{
+    "java.project.sourcePaths": ["src/main/java", "src/test/java", "build/generated"],
+    "java.project.outputPath": "build/ide",
+    "java.project.referencedLibraries": ["lib/*.jar"]
+}

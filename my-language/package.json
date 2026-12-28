@@ -1,0 +1,11 @@
+{
+    "name": "wia32-asm",
+    "displayName": "WIA32 Assembly",
+    "description": "Syntax highlighting for WIA32 assembly",
+    "version": "0.1.0",
+    "engines": { "vscode": "^1.60.0" },
+    "contributes": {
+        "languages": [{ "id": "mylang", "aliases": ["WIA32 Assembly"], "extensions": [".asm"] }],
+        "grammars": [{ "language": "mylang", "scopeName": "source.mylang", "path": "./syntaxes/mylang.tmLanguage.json" }]
+    }
+}

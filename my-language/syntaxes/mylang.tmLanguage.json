@@ -1,0 +1,39 @@
+{
+    "scopeName": "source.mylang",
+    "name": "My Language",
+    "patterns": [
+        {
+            "name": "keyword.control.mylang",
+            "match": "\\b(MODE|ADDRH|ADDRL|LDR|LDW|LDB|LDR20|LDW20|LDB20|LDPHY|SDR|SDW|SDB|SDR20|SDW20|SDB20|SDPHY|AND|ANDI|OR|ORI|XOR|XORI|NOT|SHL|SHLI|SHR|SHRI|SAR|SARI|SBIT|CBIT|ADD|ADDI|SUB|SUBI|MUL|MULI|DIV|DIVI|ADDF|ADDFI|SUBF|SUBFI|MULF|MULFI|DIVF|DIVFI|SIN|COS|TAN|CTG|ASIN|ACOS|ATAN|ACTG|NEG|NEGF|MOD|POW|POWF|SQRT|SQRTF|ABS|ABSF|EXP|LN|LOG10|SIGN|SIGNF|CLAMP|ROUND|FLOOR|CEIL|RANDOM|MOV|MOVI|MOVF|MOVIF|MOVRF|MOVFR|MOVARR|JMP24|JMP32|JTRUE|JFLSE|JISBIT|JISMSK|JNEQL|JNEQLF|JGRE|JGREF|JGEQ|JGEQF|JLEQ|JLEQF|RWCNTX|PUSH|POP|CALL|RET|PRINT|GTIM|STIM|BREACKPOINT)\\b"
+        },
+        {
+            "name": "comment.line.mylang",
+            "match": "//.*$"
+        },
+        {
+            "name": "comment.block.mylang",
+            "begin": "/\\*",
+            "end": "\\*/"
+        },
+        {
+            "name": "string.quoted.double.mylang",
+            "begin": "\"",
+            "end": "\"",
+            "patterns": [
+                {
+                    "name": "constant.character.escape.mylang",
+                    "match": "\\\\."
+                }
+            ]
+        },
+        {
+            "name": "constant.numeric.mylang",
+            "match": "\\b\\d+(\\.\\d+)?\\b"
+        },
+        {
+            "name": "entity.name.function.mylang",
+            "match": "\\b[A-Za-z_][A-Za-z0-9_]*:"
+        }
+    ],
+    "repository": {}
+}
